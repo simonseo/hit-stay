@@ -1,0 +1,8 @@
+node_modules/
+video/media/
+video/audio/
+video/__pycache__/
+video/*.pyc
+video/*.mp4
+video/*.wav
+.DS_Store
