@@ -1,0 +1,291 @@
+1
+00:00:00,000 --> 00:00:02,964
+At its heart, HIT, STAY is a game of chicken.
+
+2
+00:00:02,964 --> 00:00:11,461
+2 players take turns drawing cards from a shared deck, trying to land as close to a target limit as possible without crossing it.
+
+3
+00:00:11,633 --> 00:00:14,514
+Let's start with 3 cards each, all face up.
+
+4
+00:00:14,514 --> 00:00:23,423
+Alice and Bob each have a chicken on the track showing their hand's sum, and chicks trailing behind showing how many cards they hold.
+
+5
+00:00:23,600 --> 00:00:27,675
+On your turn, you choose HIT to draw a card, or STAY to lock in.
+
+6
+00:00:27,975 --> 00:00:32,224
+Alice hits a three, marching right up to 8 with 4 chicks.
+
+7
+00:00:32,624 --> 00:00:36,099
+Bob hits a four, and tumbles straight off the cliff.
+
+8
+00:00:36,099 --> 00:00:36,701
+He busts.
+
+9
+00:00:36,933 --> 00:00:39,992
+Stop too early and an opponent can pass you.
+
+10
+00:00:39,992 --> 00:00:41,800
+Push too far and you bust.
+
+11
+00:00:41,800 --> 00:00:51,466
+Even better, the 35-card deck includes 7 minus-one cards that step your chicken backward, giving you a rescue, or extra chicks to win ties.
+
+12
+00:00:51,633 --> 00:00:55,952
+When every card is face up, everyone can see your exact total.
+
+13
+00:00:55,952 --> 00:00:59,157
+So HIT, STAY hides 2 of your 3 starting cards.
+
+14
+00:00:59,333 --> 00:01:01,691
+Each player picks 1 card to reveal.
+
+15
+00:01:01,691 --> 00:01:06,543
+Instantly, neither player knows where the other's chicken really stands.
+
+16
+00:01:06,543 --> 00:01:12,135
+They could be at the revealed card, 2 steps behind it, or way ahead near the cliff.
+
+17
+00:01:12,333 --> 00:01:15,075
+Now watch a fast round with hidden cards.
+
+18
+00:01:15,075 --> 00:01:26,981
+Players hit and stay in turn, shifting those outlines without ever confirming the true total, until Showdown flips every card open and reveals where the chickens actually landed.
+
+19
+00:01:27,166 --> 00:01:30,236
+Hidden information is what makes betting work.
+
+20
+00:01:30,236 --> 00:01:39,311
+Before anyone draws, you only see your opponent's single open card, a chicken outline with a question mark parked at that visible value.
+
+21
+00:01:39,500 --> 00:01:42,719
+In First Bets, you put money behind your read.
+
+22
+00:01:42,719 --> 00:01:46,989
+Maybe Alice says, I bet $10 that I beat you, and Bob accepts.
+
+23
+00:01:47,166 --> 00:01:52,403
+Then players hit and stay, nudging those question-mark outlines down the track.
+
+24
+00:01:52,403 --> 00:01:58,965
+When hands lock, Second Bets let you press a strong hand, or bluff when your opponent looks busted.
+
+25
+00:01:59,133 --> 00:02:05,999
+Only after both betting rounds do the hidden cards flip open and the real chickens appear at Showdown.
+
+26
+00:02:05,999 --> 00:02:10,845
+Now let's play 1 complete round with real chips and exact betting rules.
+
+27
+00:02:11,066 --> 00:02:16,852
+In a real game, everyone plays with chips, and the last player with chips wins.
+
+28
+00:02:16,852 --> 00:02:20,514
+Alice starts this round with 22 chips; Bob has 18.
+
+29
+00:02:20,700 --> 00:02:27,077
+First, both players pay a forced starting bet called the ante: 1 chip each into the center pot.
+
+30
+00:02:27,266 --> 00:02:33,697
+Next, the dealer rolls an 8-sided die numbered 5 through 12 to set the round's limit.
+
+31
+00:02:33,697 --> 00:02:34,757
+It lands on 9.
+
+32
+00:02:34,933 --> 00:02:40,681
+The dealer deals 3 face-down cards to each player from the 35-card deck.
+
+33
+00:02:40,866 --> 00:02:43,266
+Each player picks 1 card to reveal.
+
+34
+00:02:43,266 --> 00:02:48,273
+Alice shows a three; Bob shows a two, keeping their other 2 cards secret.
+
+35
+00:02:48,466 --> 00:02:49,902
+Now First Bets begin.
+
+36
+00:02:49,902 --> 00:02:54,280
+On your turn, you have 3 choices: fold, check or call, or raise.
+
+37
+00:02:54,566 --> 00:02:55,544
+First, folding.
+
+38
+00:02:55,544 --> 00:03:00,106
+If your hand feels too weak, or you think you've busted, you can fold.
+
+39
+00:03:00,506 --> 00:03:07,493
+You leave any chips you already put into the pot, step out of the round, and protect the rest of your stack.
+
+40
+00:03:07,993 --> 00:03:15,276
+If everyone else folds, the last player left wins the pot right away without ever showing their hidden cards.
+
+41
+00:03:15,566 --> 00:03:20,335
+Since nobody has bet yet, Alice checks, passing the turn for 0 chips.
+
+42
+00:03:20,835 --> 00:03:24,193
+Bob raises by 2 chips, sliding 2 into the pot.
+
+43
+00:03:24,743 --> 00:03:30,369
+To stay in the hand, Alice calls by matching those 2 chips, bringing the pot to 6.
+
+44
+00:03:30,766 --> 00:03:34,154
+Notice the difference between those 3 words.
+
+45
+00:03:34,654 --> 00:03:38,646
+Check and call both keep you in without raising the stakes.
+
+46
+00:03:39,196 --> 00:03:41,864
+You check when there is no bet to match.
+
+47
+00:03:42,664 --> 00:03:46,223
+And you call when you must match an opponent's raise.
+
+48
+00:03:47,223 --> 00:03:50,260
+Calling closes the bet so the round moves on.
+
+49
+00:03:51,060 --> 00:03:56,803
+While raising adds extra chips on top, forcing your opponent to call, reraise, or fold.
+
+50
+00:03:57,500 --> 00:04:01,922
+With first bets settled, players take turns choosing HIT or STAY.
+
+51
+00:04:02,100 --> 00:04:04,030
+Alice hits and draws a three.
+
+52
+00:04:04,030 --> 00:04:05,693
+Bob hits and draws a one.
+
+53
+00:04:05,966 --> 00:04:13,504
+Alice hits again and draws a minus one, pulling her visible total down to 5 while adding another card to her hand.
+
+54
+00:04:13,904 --> 00:04:16,929
+Bob likes his hidden total and chooses STAY.
+
+55
+00:04:17,200 --> 00:04:22,603
+Even after Bob stays, Alice can keep hitting until she stays or the deck runs out.
+
+56
+00:04:22,903 --> 00:04:28,000
+She hits a four, putting an exact 9 on the table in plain sight, and stays.
+
+57
+00:04:28,266 --> 00:04:29,760
+Now comes Second Bets.
+
+58
+00:04:29,760 --> 00:04:37,299
+Looking across the table, Bob sees 9 in Alice's open cards, so any positive hidden cards would mean she busted.
+
+59
+00:04:37,666 --> 00:04:39,720
+Alice raises by 2 chips.
+
+60
+00:04:40,770 --> 00:04:48,378
+Confident he has her beat, Bob reraises by 8, putting 10 chips into the pot to match her 2 and add 8 more.
+
+61
+00:04:49,466 --> 00:04:53,713
+Alice reraises 5 more, sliding 13 chips into the pot.
+
+62
+00:04:54,863 --> 00:04:59,798
+Bob calls with his last 5 chips, going all-in for a 36-chip pot.
+
+63
+00:05:00,666 --> 00:05:03,375
+At Showdown, all hidden cards flip open.
+
+64
+00:05:03,375 --> 00:05:08,724
+Closest total at or below 9 wins, and if everyone busts, the pot splits evenly.
+
+65
+00:05:08,966 --> 00:05:12,882
+Bob reveals a five and a one: an exact 9 with 4 cards.
+
+66
+00:05:13,100 --> 00:05:15,637
+Alice reveals a one and a minus one.
+
+67
+00:05:15,637 --> 00:05:19,653
+They cancel to 0, leaving her at 9 too, but with 6 cards.
+
+68
+00:05:19,933 --> 00:05:23,168
+If players tie, whoever has more cards wins.
+
+69
+00:05:23,168 --> 00:05:27,578
+Alice has 6 cards and Bob has 4, so Alice wins all 36 chips.
+
+70
+00:05:27,866 --> 00:05:30,782
+Any player who hits 0 chips is eliminated.
+
+71
+00:05:30,782 --> 00:05:34,254
+Bob is out, making Alice the last player standing.
+
+72
+00:05:34,533 --> 00:05:38,883
+2 rounds of betting around HIT or STAY, and a showdown at the end.
+
+73
+00:05:38,883 --> 00:05:40,926
+That was the game of HIT, STAY.
